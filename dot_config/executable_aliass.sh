@@ -10,6 +10,5 @@ alias npmx bunx
 alias uvsh "source .venv/bin/activate.fish"
 #alias dig doggo
 alias vim nvim
-alias docker podman
 #alias git "grit"
 #alias docker "nerdctl"
